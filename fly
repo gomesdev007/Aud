@@ -22,10 +22,10 @@ Tab:CreateButton({
 })
 
 Tab:CreateButton({
-    Name = "Animação Pesada",
+    Name = "Animação Pa",
     Callback = function()
         loadstring(game:HttpGet(
-            "https://raw.githubusercontent.com/giobolqv1/invincible-characters-animations-by-GioBolqv1/refs/heads/main/universal.lua"
+            "https://raw.githubusercontent.com/TheRealAvrwm/Zephyr-V2/refs/heads/main/script.lua"
         ))()
     end
 })
