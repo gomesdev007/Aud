@@ -12,6 +12,14 @@ local Window = Rayfield:CreateWindow({
 })
 
 local Tab = Window:CreateTab("Principal", 4483362458)
+Tab:CreateButton({
+    Name = "Chamar Drop Click",
+    Callback = function()
+        loadstring(game:HttpGet(
+            "https://rawscripts.net/raw/Universal-Script-THE-REAL-dropkick-177199"
+        ))()
+    end
+})
 
 Tab:CreateButton({
     Name = "Animação Pesada",
@@ -23,10 +31,10 @@ Tab:CreateButton({
 })
 
 Tab:CreateButton({
-    Name = "Chamar Drop Click",
+    Name = "Animação Pesada",
     Callback = function()
         loadstring(game:HttpGet(
-            "https://rawscripts.net/raw/Universal-Script-THE-REAL-dropkick-177199"
+            "https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua"
         ))()
     end
 })
